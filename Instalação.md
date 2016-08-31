@@ -11,7 +11,7 @@ Artistas\PagSeguro\PagSeguroServiceProvider::class
 ```
 
 E a seguinte Facade:
-```
+```php
 'PagSeguro' => Artistas\PagSeguro\PagSeguroFacade::class
 ```
 
@@ -21,7 +21,7 @@ php artisan vendor:publish
 ```
 
 Adicione os parâmetros de configuração no seu arquivo .env
-```
+```php
 PAGSEGURO_SANDBOX=true
 PAGSEGURO_EMAIL=
 PAGSEGURO_TOKEN=
